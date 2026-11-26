@@ -50,7 +50,7 @@ def main() -> None:
         "customer_summary": analysis.customer_summary(df).to_frame("value"),
     }
     for name, table in results.items():
-        table.to_csv(TABLES / f"{name}.csv")
+        table.to_csv(TABLES / f"{name}.csv", float_format="%.2f")  # 2 decimals: stable across pandas versions
         print(f"\n=== {name} ===\n{table.head(12).to_string()}")
 
     print("\n4/4 Saving charts ...")
