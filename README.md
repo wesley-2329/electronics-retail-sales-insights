@@ -105,7 +105,8 @@ electronics-retail-sales-insights/
 ├── tests/test_pipeline.py             pytest checks
 ├── run_analysis.py                    one-command run
 ├── requirements.txt
-└── LICENSE                            MIT (code) + note on data licence
+├── LICENSE                            MIT (code)
+└── NOTICE.md                          data licence notice
 ```
 
 ## Run it on a Mac with VS Code
