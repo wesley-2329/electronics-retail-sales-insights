@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+# unpacked dataset (re-created from data/raw/*.7z)
+data/raw/csv-100k/
+.DS_Store
+.env
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

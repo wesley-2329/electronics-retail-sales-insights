@@ -1,0 +1,11 @@
+check,rows
+sales rows,223974
+missing values in sales,0
+duplicate order lines (OrderKey + LineNumber),0
+quantity <= 0,0
+net price <= 0,0
+net price above list price,0
+delivered before ordered,0
+unknown product keys,0
+unknown customer keys,0
+unknown store keys,0
